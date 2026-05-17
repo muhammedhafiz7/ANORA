@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F5F1EB;
+  --foreground: #1A1714;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #1A1714;
+  color: #F5F1EB;
+}
+
+.eyebrow {
+  @apply text-[11px] uppercase tracking-widest text-mute;
+}
+
+.divider {
+  @apply border-t border-line;
+}
+
+.btn-line {
+  @apply inline-flex items-center gap-2 text-[12px] uppercase tracking-widest border-b border-ink pb-1 hover:opacity-60 transition;
+}
+
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: scroll 38s linear infinite;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
